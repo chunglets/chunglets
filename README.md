@@ -2,10 +2,9 @@
 Check [Wintryrune](https://wintryrune.straw.page/) NOW
 
 [Color my tree](https://colormytree.me/2026/01M8W6ST0N0GS84TDHPVQZQVSF) if you want idk
-
+<br/><br/><br/>
 ୨⋆୧
-
-
+<br/><br/><br/>
 <sup>Read my [straw.page](https://quandyne.straw.page/) for my byi and dni. ok thanks</sup>
 
 
