@@ -6,7 +6,7 @@ Check [Wintryrune](https://wintryrune.straw.page/) NOW
 
 Read my [straw.page](https://quandyne.straw.page/) for my byi and dni. ok thanks
 
-And check out my new, remade [art straw](https://waspchaaan.straw.page) with regular updates!
+And check out my new, remade [art straw](https://waspchaaan.straw.page) with very slow updates ;-;
 
 I follow pretty skins btdubz,, you guys are talented, ok? ok.
 
