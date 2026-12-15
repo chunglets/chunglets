@@ -1,3 +1,5 @@
+<sup>remaking this to look decent, ok?</sup>
+<br>
 
 Check [Wintryrune](https://wintryrune.straw.page/) NOW
 
@@ -12,12 +14,6 @@ Check [Wintryrune](https://wintryrune.straw.page/) NOW
 
 
 <sup>I follow pretty skins btdubz,, you guys are talented, ok? ok.</sup>
-
-
-<img width="2245" height="1303" alt="ton" src="https://github.com/user-attachments/assets/77a11329-37d3-444e-9aaa-6f124f52471a" />
-
-how do i make this pretty
-
 
 
 
