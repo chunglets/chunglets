@@ -22,7 +22,8 @@ ${{\color{#f8e8c0}{\textsf{. 𓆝 . 𓆟 𓆞 𓆝 𓆟 . 𓆝 . 𓆟 𓆞 𓆝 
 
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Afacad&duration=4000&pause=1000&color=FFFFFF&center=true&repeat=false&width=435&lines=*+The+wind+is+howling...)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Caudex&duration=4000&pause=5000&color=FFFFFF&center=true&width=435&lines=*+The+wind+is+howling...)](https://git.io/typing-svg)
+
 <br>
 
 ${{\color{#ff0000}{\textsf{WASP}}}}$
